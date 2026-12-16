@@ -1,0 +1,38 @@
+{
+  "name": "signalpm-ai",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test tests.mjs routes.test.mjs",
+    "build": "next build --webpack",
+    "dev": "next dev",
+    "start": "next start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@google/genai": "^3.11.0",
+    "@radix-ui/react-slot": "^1.5.3",
+    "@supabase/supabase-js": "^2.120.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/papaparse": "^5.5.3",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "class-variance-authority": "^0.7.1",
+    "lucide-react": "^1.93.0",
+    "next": "^16.5.2",
+    "papaparse": "^5.7.2",
+    "playwright-core": "^1.66.0",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "zod": "^4.6.7"
+  }
+}
